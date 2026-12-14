@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Checkout the code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build throw away container for test
         run: docker build -t test-deploy:test ./
@@ -21,7 +21,7 @@ jobs:
 
     steps:
       - name: Checkout the code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Config AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
